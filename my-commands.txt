@@ -1,0 +1,16 @@
+cd desktop
+cd restaurant menu
+git init
+git add .
+git commit -m "First commit - Added restaurant menu webpage"
+dir
+git remote -v
+git branch
+git branch -m master
+git push -u origin master
+git remote remove origin
+git remote add origin https://github.com/godspowerrr/restaurant-menu-webpage-project.git
+git branch
+git branch -m master 
+git push -u origin master 
+doskey /history > my-commands.txt
